@@ -1,1 +1,1 @@
-Welcome to the sgc_docs wiki!
+Aqui encontraras toda la informacion necesaria para el manejo del software SGC
